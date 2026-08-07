@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cawayne Bryan — Resume</title>
+<style>
+  :root {
+    --ink: #1f2a24;
+    --muted: #5b6b62;
+    --accent: #2f6f4f;
+    --line: #d9e0da;
+    --bg: #ffffff;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: #eef1ee;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+
+  .page {
+    max-width: 850px;
+    margin: 40px auto;
+    background: var(--bg);
+    padding: 56px 64px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  }
+
+  header {
+    text-align: center;
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 18px;
+    margin-bottom: 28px;
+  }
+
+  h1 {
+    margin: 0 0 6px;
+    font-size: 32px;
+    letter-spacing: 1px;
+    color: var(--ink);
+    font-weight: 700;
+  }
+
+  .contact {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .contact a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .contact span::after {
+    content: " | ";
+    color: var(--line);
+  }
+  .contact span:last-child::after { content: ""; }
+
+  h2.section {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    border-bottom: 1px solid var(--line);
+    margin: 30px 0 14px;
+    padding-bottom: 4px;
+  }
+
+  .summary {
+    font-size: 15px;
+    color: var(--ink);
+  }
+
+  .entry {
+    margin-bottom: 18px;
+  }
+
+  .entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+  }
+
+  .entry-title {
+    font-weight: 700;
+    font-size: 15px;
+  }
+
+  .entry-date {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12.5px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .entry-sub {
+    font-style: italic;
+    color: var(--muted);
+    font-size: 13.5px;
+    margin-bottom: 6px;
+  }
+
+  ul.bullets {
+    margin: 6px 0 0;
+    padding-left: 20px;
+  }
+
+  ul.bullets li {
+    margin-bottom: 5px;
+    font-size: 13.8px;
+  }
+
+  .cert-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 13.8px;
+  }
+
+  .cert-list li {
+    margin-bottom: 5px;
+    padding-left: 14px;
+    position: relative;
+  }
+
+  .cert-list li::before {
+    content: "•";
+    color: var(--accent);
+    position: absolute;
+    left: 0;
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 10px;
+    font-size: 13.8px;
+  }
+
+  .skills-grid .cat {
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .skills-grid .items {
+    color: var(--muted);
+  }
+
+  @media print {
+    body { background: var(--bg); }
+    .page { box-shadow: none; margin: 0; padding: 40px 50px; }
+  }
+
+  @media (max-width: 600px) {
+    .page { padding: 32px 24px; }
+    .entry-header { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>CAWAYNE BRYAN</h1>
+    <div class="contact">
+      <span>Middletown, Ohio</span>
+      <span><a href="mailto:cawaynebryan@gmail.com">cawaynebryan@gmail.com</a></span>
+      <span>(509) 432-5139</span>
+      <span><a href="https://www.linkedin.com/in/cawayne-bryan-1085b9179/" target="_blank">LinkedIn</a></span>
+    </div>
+  </header>
+
+  <section>
+    <h2 class="section">Professional Summary</h2>
+    <p class="summary">Soil Scientist and researcher with over four years of applied experience in land capability assessment, soil surveys, and field-based experimentation, complemented by graduate research at Washington State University. Proficient in quantitative data analysis, digital soil mapping, GIS-based spatial analysis, and remote sensing, with programming experience in Python and R. Brings an international research perspective shaped by professional and academic work across Jamaica, Costa Rica, and the United States.</p>
+  </section>
+
+  <section>
+    <h2 class="section">Education</h2>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Washington State University</span>
+        <span class="entry-date">Pullman, USA</span>
+      </div>
+      <div class="entry-sub">Master of Science in Soil Science (STEM-Designated) — July 2026</div>
+      <ul class="bullets">
+        <li>Thesis: Optimizing Canola Production through Depth-Specific Lime Application</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">EARTH University</span>
+        <span class="entry-date">Costa Rica</span>
+      </div>
+      <div class="entry-sub">Bachelor of Science in Agricultural Science (Licentiate), GPA: 8.9/10.0 — December 2019</div>
+      <ul class="bullets">
+        <li>Graduation Project: Design and construction of a low-cost Arduino microcontroller-based weather station</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section">Experience</h2>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Regional Land Capability Planner</span>
+        <span class="entry-date">August 2020 – 2024</span>
+      </div>
+      <div class="entry-sub">Agricultural Land Management Division, Ministry of Agriculture, Fisheries and Mining — Jamaica</div>
+      <ul class="bullets">
+        <li>Conduct land capability assessments and rural land evaluation studies to determine crop suitability and appropriate land use, informing agricultural development plans and policy recommendations.</li>
+        <li>Design and execute field experiments to establish nutrient regimes for key crops, contributing to the development of local agricultural databases.</li>
+        <li>Collect and analyze soil, water, and plant samples from field sites, coordinating with laboratory staff to assess soil fertility, pH, and nutrient content in support of evidence-based recommendations.</li>
+        <li>Develop thematic maps using ArcGIS and Google Earth Engine, visualizing soil fertility, land cover, and plant indices (NDVI, BSI, NDWI) to guide targeted field interventions.</li>
+        <li>Verify accuracy of GIS lines, polygons, and attribute data in national soils, land use, and land capability databases, maintaining cartographic standards across all mapping outputs.</li>
+        <li>Validate aerial photo interpretations through field site visits, ensuring accurate national land use and land cover mapping.</li>
+        <li>Advise farmers and agricultural stakeholders on soil conservation, crop selection, land management, and sustainable production practices.</li>
+        <li>Deliver training workshops to field staff and students on drone technology integration and remote sensing techniques for land evaluation and agricultural monitoring.</li>
+        <li>Partner with Local Planning Authorities on subdivision applications, providing technical land management input throughout the development approval process.</li>
+        <li>Support divisional Work Plan and Operational Plan development and represent the division on inter-agency committees related to land resource management.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Professional Experience Student Trainee (Applied Research)</span>
+        <span class="entry-date">January 2019 – December 2019</span>
+      </div>
+      <div class="entry-sub">EARTH University — Costa Rica</div>
+      <ul class="bullets">
+        <li>Led a technical team in designing and developing Arduino-based sensor solutions for agricultural and forestry challenges, including a low-cost weather station for environmental data collection.</li>
+        <li>Conducted applied agricultural research on sustainable crop production methodologies under tropical conditions.</li>
+        <li>Integrated automation technologies into agricultural workshops, promoting precision agriculture practices among students and farming communities.</li>
+        <li>Mobilized rural communities to support agricultural development initiatives and advance sustainable land use practices.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Intern, Agricultural Operations</span>
+        <span class="entry-date">September 2018 – December 2018</span>
+      </div>
+      <div class="entry-sub">Martha's Best Papaya — Jamaica</div>
+      <ul class="bullets">
+        <li>Analyzed the postharvest supply chain for papaya production, identifying efficiency improvements and waste reduction opportunities.</li>
+        <li>Applied GPS technology for precision farm mapping to enhance land management strategies and farm operations.</li>
+        <li>Evaluated and optimized pest management strategies through integrated pest management (IPM), improving efficiency and reducing chemical use.</li>
+        <li>Launched new venture products, including organic turmeric and cassava production.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section">Certifications</h2>
+    <ul class="cert-list">
+      <li>New Fertilizer Technologies for Developing Countries — Chengdu, China (2023)</li>
+      <li>Digital Soil Mapping: Nutrient and Organic Carbon Stock — University of the West Indies (UWI), Trinidad (2023)</li>
+      <li>Complete Python Pro Bootcamp — Udemy (2022)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="section">Skills</h2>
+    <div class="skills-grid">
+      <div>
+        <div class="cat">Land Use &amp; Soil Science</div>
+        <div class="items">Land capability classification, rural land evaluation, crop suitability assessment, soil sampling and fertility management, field experimental design, mined-out land reclamation assessment</div>
+      </div>
+      <div>
+        <div class="cat">Programming &amp; Data Analysis</div>
+        <div class="items">Python, R, JavaScript, C, digital soil mapping, statistical analysis</div>
+      </div>
+      <div>
+        <div class="cat">Geospatial &amp; Cartographic</div>
+        <div class="items">ArcGIS, QGIS, Google Earth Engine, GPS field mapping, aerial photo interpretation, GIS database management (soils, land use, land capability)</div>
+      </div>
+      <div>
+        <div class="cat">Remote Sensing</div>
+        <div class="items">NDVI, BSI, NDWI vegetation and land cover analysis, drone technology for agricultural monitoring</div>
+      </div>
+      <div>
+        <div class="cat">Languages</div>
+        <div class="items">English (Native/Professional), Spanish (Proficient)</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
